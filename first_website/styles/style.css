@@ -1,0 +1,83 @@
+  body{
+
+      background-image: url("background.jpg");
+       background-size: cover;
+       background-repeat: no-repeat;
+
+
+
+  }
+
+.nav{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    color: aliceblue;
+    
+}
+
+.list1{
+
+    list-style: none;
+    display: flex;
+    color: aliceblue;
+    margin-left: 20px;
+    flex-direction: row;
+   gap: 25px;
+    
+}
+
+.sayem{
+
+    color: aliceblue;
+    font-size: xx-large;
+    display: block;
+   align-items: center;
+   justify-items: center;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+.passage{
+
+    color: beige;
+    font-size: medium;
+}
+
+.intro{
+
+    display: block;
+    align-items: center;
+    margin-left: auto;
+    justify-items: center;
+    margin-right: auto;
+   
+
+}
+
+
+.img{
+
+margin-left: auto;
+justify-items: center;
+align-items: center;
+display: block;
+margin-right: auto;
+border-radius: 50px;
+
+}
+
+.button{
+
+    color: aliceblue;
+    padding: 15px;
+    background-color: chartreuse;
+    font-size: medium;
+    border-radius: 5px;
+    display: block ;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
